@@ -1,44 +1,78 @@
 # PLC Robotic Palletising System
 
-A ladder-logic PLC simulation project representing selected control functions for a robotic palletising and material-handling workflow.
+A ladder-logic PLC simulation illustrating selected control functions for a robotic palletising and material-handling workflow.
 
-## Project file
+## Project Overview
 
-- `robotic-palletising-system.json` — Scan Cycle Labs project export (revision 86).
+This project represents selected PLC control functions for a material-handling system involving box detection, size classification, rejection logic and robotic pick confirmation.
 
-## Environment and configuration
+**Project environment:** Scan Cycle Labs  
+**Programming language:** Ladder Logic  
+**Program:** MainProgram  
+**Routine:** MainRoutine  
+**Scan mode:** Classic  
+**Configured scan time:** 20 ms  
+**Enabled ladder rungs:** 4
 
-- **Project format:** Scan Cycle Labs project interchange JSON
-- **Program:** MainProgram
-- **Routine:** MainRoutine
-- **Programming language:** Ladder Logic
-- **Scan mode:** Classic
-- **Configured scan time:** 20 ms
-- **PLC tags:** 32
+## System Workflow
 
-## Control concepts represented
+1. The system receives a start command and checks stop and fault conditions.
+2. A detected box is evaluated using its size-classification flags.
+3. Boxes without an active size classification are marked for rejection.
+4. Classified boxes generate a pick command.
+5. Gripper feedback is used to confirm the pick operation.
 
-The project defines tags for:
-- Start/stop and system-running status
-- Emergency stop and motor/robot fault conditions
-- Box detection and small, medium and large box classification
-- Conveyor and infeed motor control
-- Robot activity, pick position and place position
-- Gripper command and gripper status
-- Pick/place command and completion flags
-- Reject handling and pallet/layer counters
+## Ladder Logic Implementation
 
-The ladder routine contains four enabled rungs. Refer to the project file for the exact implemented conditions and outputs. A tag declaration alone does not establish that its associated function is fully implemented.
+### Rung 0 – System Start/Stop Control
+- Checks the Start_PB input or the existing system_running state.
+- Uses Stop_PB, Estop, motor_overload and Robot_Fault as permissive conditions.
+- Controls the system_running output.
 
-## Scope and accuracy
+### Rung 1 – Box Rejection Logic
+- Requires system_running and box_detected.
+- Checks that small_box, medium_box and large_box are all inactive.
+- Activates Reject_Box when no classification is present.
 
-This repository contains a Scan Cycle Labs simulation export. It is **not** a native Siemens TIA Portal or CODESYS project archive, and it should not be represented as the original project files from an internship or as evidence of a physical industrial robot deployment.
+### Rung 2 – Pick Command Generation
+- Requires system_running and box_detected.
+- Checks for an active small_box, medium_box or large_box classification.
+- Activates Pick_Command when a detected box has an active classification.
 
-The project is shared for learning, review and discussion of PLC tags and ladder-logic structure.
+### Rung 3 – Pick Completion
+- Requires system_running, Pick_Command and gripper_ok.
+- Activates Pick_Complete to indicate successful pick confirmation.
 
-## How to inspect
+## Important PLC Tags
 
-Open the JSON file in a text editor or import it into a compatible Scan Cycle Labs environment, if supported by your version.
+| Tag | Function |
+|---|---|
+| Start_PB | Start pushbutton |
+| Stop_PB | Stop pushbutton |
+| Estop | Emergency stop status |
+| motor_overload | Motor fault status |
+| Robot_Fault | Robot fault status |
+| system_running | System operating state |
+| box_detected | Box detection status |
+| small_box | Small box classification |
+| medium_box | Medium box classification |
+| large_box | Large box classification |
+| Reject_Box | Box rejection flag |
+| Pick_Command | Pick request |
+| gripper_ok | Gripper status feedback |
+| Pick_Complete | Pick confirmation |
+
+## Implementation Scope
+
+The current project implements system-running control, unclassified-box rejection, pick-command generation and pick confirmation.
+
+Although additional tags are declared for conveyor control, robot positioning, placement and pallet counters, the current four-rung routine does not implement a complete pick-and-place cycle. The export also does not contain an HMI configuration or configured I/O links.
+
+## Project File
+
+`robotic-palletising-system.json` – Scan Cycle Labs project export, revision 86.
+
+**Note:** This is a Scan Cycle Labs simulation export, not a native Siemens TIA Portal or CODESYS project archive.
 
 ## Author
 
