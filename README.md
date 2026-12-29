@@ -22,8 +22,6 @@ A ladder-logic PLC simulation implementing a step-based robotic arm and gripper 
 
 **Video demo:** [Watch the PLC project demonstration](project-demo.mp4)
 
-The original screen recording shows the ladder routine, tag table and runtime behaviour. Replace the placeholder above with the unlisted YouTube or other shareable video URL.
-
 ## Screenshots from the original recording
 
 ### Main ladder routine – fault monitoring and reset
