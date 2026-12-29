@@ -72,8 +72,7 @@ Although additional tags are declared for conveyor control, robot positioning, p
 
 `robotic-palletising-system.json` – Scan Cycle Labs project export, revision 86.
 
-**Note:** This is a Scan Cycle Labs simulation export, not a native Siemens TIA Portal or CODESYS project archive.
-
+**Note:** This is a Scan Cycle Labs simulation export.
 ## Author
 
 Monika Ashlee S.
