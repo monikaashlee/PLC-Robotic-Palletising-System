@@ -1,0 +1,2171 @@
+{
+  "format": "SCAN-CYCLE-LABS-PROJECT-V1",
+  "project": {
+    "contractVersion": "FORGE-PROJECT-INTERCHANGE-V1",
+    "document": {
+      "id": "project-3d549bed-d158-44a3-a739-e7f10469cf8c",
+      "formatVersion": "1.1",
+      "revision": 216,
+      "metadata": {
+        "name": "Untitled project",
+        "description": "Build your first Ladder routine.",
+        "difficulty": "BEGINNER",
+        "category": "Fundamentals"
+      },
+      "controller": {
+        "scanMode": "CLASSIC",
+        "scanTimeMs": 20,
+        "tags": [
+          {
+            "id": "tag_523a2bde-25f2-4d6f-b71a-742e95bae3ea",
+            "name": "Arm_Down",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:23.120Z"
+          },
+          {
+            "id": "tag_cf937b57-d82b-4310-8f24-b61cdfc36e9d",
+            "name": "Arm_Extend",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:04.038Z"
+          },
+          {
+            "id": "tag_c9d72a63-5a7c-4300-b9a6-87e64faad2e6",
+            "name": "Arm_Up",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:02:54.499Z"
+          },
+          {
+            "id": "tag_75615605-5b74-46b1-bcf7-6bf83d550973",
+            "name": "E_Stop",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:10:26.233Z"
+          },
+          {
+            "id": "tag_b5762f4e-d689-4c1a-8c86-536d5eda7874",
+            "name": "Fault",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:08.404Z"
+          },
+          {
+            "id": "tag_4df3cfac-69f9-4b5d-8255-9af0a9597730",
+            "name": "Gripper_Close",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:26.209Z"
+          },
+          {
+            "id": "tag_bb8b19fc-984e-4f71-ab47-a0a92327f3be",
+            "name": "Reset_Button",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:21:26.755Z"
+          },
+          {
+            "id": "tag_4b44cae0-387a-4d31-8d40-34588329d830",
+            "name": "Sensor_Position",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T04:01:03.994Z"
+          },
+          {
+            "id": "tag_1d99a800-90d1-41ef-953c-a825fa9e479b",
+            "name": "Start_Button",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": true,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:13.738Z"
+          },
+          {
+            "id": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed",
+            "name": "Step_ArmDown",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:23.085Z"
+          },
+          {
+            "id": "tag_042f639d-0a20-4739-9c23-6d2a37863360",
+            "name": "Step_ArmUp",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T04:08:35.529Z"
+          },
+          {
+            "id": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a",
+            "name": "Step_Extend",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:13.138Z"
+          },
+          {
+            "id": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14",
+            "name": "Step_Grip",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:26.174Z"
+          },
+          {
+            "id": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54",
+            "name": "Step_Idle",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": true,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:14.270Z"
+          },
+          {
+            "id": "tag_b93327b1-2484-4358-98a7-10750410d97f",
+            "name": "Stop_Button",
+            "type": "BOOL",
+            "access": "READ_WRITE",
+            "initialValue": false,
+            "value": false,
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T04:56:58.283Z"
+          },
+          {
+            "id": "system:AlwaysOff",
+            "name": "System_AlwaysOff",
+            "type": "BOOL",
+            "access": "READ_ONLY",
+            "initialValue": false,
+            "value": false,
+            "description": "Engine-owned system tag: always 0.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T03:03:40.847Z"
+          },
+          {
+            "id": "system:AlwaysOn",
+            "name": "System_AlwaysOn",
+            "type": "BOOL",
+            "access": "READ_ONLY",
+            "initialValue": true,
+            "value": true,
+            "description": "Engine-owned system tag: always 1.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T03:03:40.847Z"
+          },
+          {
+            "id": "system:Clock_1s",
+            "name": "System_Clock_1s",
+            "type": "BOOL",
+            "access": "READ_ONLY",
+            "initialValue": false,
+            "value": false,
+            "description": "Engine-owned system tag: changes state every 1.000 s of runtime time; 0 at reset.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:05.657Z"
+          },
+          {
+            "id": "system:Clock_5s",
+            "name": "System_Clock_5s",
+            "type": "BOOL",
+            "access": "READ_ONLY",
+            "initialValue": false,
+            "value": false,
+            "description": "Engine-owned system tag: changes state every 5.000 s of runtime time; 0 at reset.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:02.657Z"
+          },
+          {
+            "id": "system:Scan_Count",
+            "name": "System_Scan_Count",
+            "type": "DINT",
+            "access": "READ_ONLY",
+            "initialValue": 0,
+            "value": 1107,
+            "description": "Engine-owned system tag: the number of the scan being executed; 0 at reset.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:36:05.838Z"
+          },
+          {
+            "id": "system:Scan_First",
+            "name": "System_Scan_First",
+            "type": "BOOL",
+            "access": "READ_ONLY",
+            "initialValue": false,
+            "value": false,
+            "description": "Engine-owned system tag: 1 during the first scan after reset or project load, then 0.",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:18.537Z"
+          },
+          {
+            "id": "tag_279bc86d-4ea2-4621-ba3b-51b5b99d27df",
+            "name": "T_ArmDown",
+            "type": "TIMER",
+            "access": "READ_WRITE",
+            "initialValue": {
+              "PRE": 3000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "value": {
+              "PRE": 3000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "description": "",
+            "scope": "program:program-main",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:29:41.319Z"
+          },
+          {
+            "id": "tag_73866f9e-0ce8-428c-aa2c-06603a8f37ad",
+            "name": "T_ArmDown",
+            "type": "TIMER",
+            "access": "READ_WRITE",
+            "initialValue": {
+              "PRE": 3000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "value": {
+              "PRE": 3000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:23.120Z"
+          },
+          {
+            "id": "tag_5b70a168-2483-4ca6-af1e-bb7461bcc984",
+            "name": "T_Fault",
+            "type": "TIMER",
+            "access": "READ_WRITE",
+            "initialValue": {
+              "PRE": 5000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "value": {
+              "PRE": 5000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "description": "",
+            "scope": "program:program-main",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:30:46.739Z"
+          },
+          {
+            "id": "tag_ea0164fa-4eae-4756-825c-8a9fcce655f5",
+            "name": "T_Fault",
+            "type": "TIMER",
+            "access": "READ_WRITE",
+            "initialValue": {
+              "PRE": 5000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "value": {
+              "PRE": 5000,
+              "ACC": 5000,
+              "EN": true,
+              "TT": false,
+              "DN": true
+            },
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:33.885Z"
+          },
+          {
+            "id": "tag_aa571fd8-19d1-4060-97f6-34093dc65062",
+            "name": "T_Grip",
+            "type": "TIMER",
+            "access": "READ_WRITE",
+            "initialValue": {
+              "PRE": 2000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "value": {
+              "PRE": 2000,
+              "ACC": 0,
+              "EN": false,
+              "TT": false,
+              "DN": false
+            },
+            "description": "",
+            "scope": "Global",
+            "forceState": null,
+            "usageCount": 0,
+            "changedAt": "2026-12-14T05:35:26.209Z"
+          }
+        ]
+      },
+      "programs": [
+        {
+          "id": "program-main",
+          "name": "MainProgram",
+          "description": "Main continuously scheduled program.",
+          "scheduled": true,
+          "mainRoutineId": "routine-main",
+          "routines": [
+            {
+              "id": "routine-main",
+              "name": "MainRoutine",
+              "language": "LADDER",
+              "rungs": [
+                {
+                  "id": "rung-b15695b9-b788-4192-ae13-6b3057e6c60b",
+                  "number": 0,
+                  "enabled": true,
+                  "comment": "",
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_924b98e7-c2c6-4c29-9caf-ac6f210f35a4",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_1d99a800-90d1-41ef-953c-a825fa9e479b"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_dacc5fac-a9af-4b89-b5c2-90f4b29cd79a",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_d3b52a0b-7dff-4312-a6b5-c2ba49a847e6",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_d7af4084-16f0-412f-ba04-88bc99fd8520",
+                        "type": "OTL",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 3
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_5dfa894f-8e73-4ffd-9319-cf5668ab3072",
+                  "number": 1,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_43fb2716-8191-4024-acd8-472b0ac1295e",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_e6574387-cf3c-45a9-971b-0abaafa43244",
+                        "type": "OTU",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_d2fecd7d-eb30-4d35-b77c-4d933f7eded9",
+                  "number": 2,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_7e6e9e54-f029-457b-810c-d096cd3e3c42",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_071cd766-6d44-400a-b428-28d4504f9ecb",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_f37f5576-bf6a-44ca-b88a-33f1baac0bae",
+                        "type": "OTE",
+                        "operands": {
+                          "destination": {
+                            "kind": "TAG",
+                            "tagId": "tag_523a2bde-25f2-4d6f-b71a-742e95bae3ea"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_6cbee940-ee70-4d1b-bba6-6fc706ca4d9e",
+                  "number": 3,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_28741cb6-2355-4f42-9cf0-cca8f9e7b695",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_630fc7b2-87d8-4f67-8826-54946918784f",
+                        "type": "TON",
+                        "operands": {
+                          "timer": {
+                            "kind": "TAG",
+                            "tagId": "tag_73866f9e-0ce8-428c-aa2c-06603a8f37ad"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_67e4326f-9ec2-4d6f-a0af-90f4b0de827b",
+                  "number": 4,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_f6a00f97-651f-410b-b5b0-2bc7d4dde88b",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "MEMBER",
+                            "tagId": "tag_73866f9e-0ce8-428c-aa2c-06603a8f37ad",
+                            "member": "DN"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_8e7b86eb-8aef-454f-959d-9697f8d0a183",
+                        "type": "OTL",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_9bb8cf84-48b2-4342-a1ef-2aadf2760aae",
+                        "type": "OTU",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_62c545ed-c011-4a45-89c9-c75adb96c27a",
+                  "number": 5,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_4c24cfd9-1457-48f9-b31d-dab2de65238d",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_da26c488-8d10-4566-a329-a3a4a0d19eda",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_d910099c-7120-4ff6-bd90-e2dcdeebecc5",
+                        "type": "OTE",
+                        "operands": {
+                          "destination": {
+                            "kind": "TAG",
+                            "tagId": "tag_4df3cfac-69f9-4b5d-8255-9af0a9597730"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_9e564683-ba7b-49f3-a98f-bdddba235590",
+                  "number": 6,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_3cc06bf4-ba3f-4b5c-97d8-d70fe7439c28",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_78a53b96-f90f-4a4a-8bea-053a5111355b",
+                        "type": "TON",
+                        "operands": {
+                          "timer": {
+                            "kind": "TAG",
+                            "tagId": "tag_aa571fd8-19d1-4060-97f6-34093dc65062"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_d2cd778b-37f7-4f33-813d-4d7d966ca04a",
+                  "number": 7,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_c270cb5b-4e9b-4593-b2c7-d8551d485539",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "MEMBER",
+                            "tagId": "tag_aa571fd8-19d1-4060-97f6-34093dc65062",
+                            "member": "DN"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "parallel",
+                        "id": "parallel_97c2f01b-fe22-4e16-bd58-c7789431b8e5",
+                        "branches": [
+                          {
+                            "id": "branch_0ca2fdfb-09cd-46eb-a217-679c996bab71",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_47577e98-ce53-40b9-9b37-1b5f9dafa38b",
+                                  "type": "OTL",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "id": "branch_bcbadaea-6cf1-4ea6-937a-b45142c55bf9",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_cb1aa8cb-df2e-475b-94b6-818132dfb36a",
+                                  "type": "OTU",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_b9a8f4cb-6ad7-461c-b4f5-adc11b8d9cac",
+                  "number": 8,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_37e34b65-0257-4a57-8f05-565492c791cc",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_071a14d3-03f8-4e02-a8fc-b508fbacb0d6",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_9f24b94d-1fa5-46b9-86f0-068c9ee2373e",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_b5762f4e-d689-4c1a-8c86-536d5eda7874"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_f57ff680-baad-475c-81ea-69c3d169098f",
+                        "type": "OTE",
+                        "operands": {
+                          "destination": {
+                            "kind": "TAG",
+                            "tagId": "tag_cf937b57-d82b-4310-8f24-b61cdfc36e9d"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 3
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_2f904cb5-1ecc-4106-bc2e-a620d3d0592d",
+                  "number": 9,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_4f6c90c4-9858-46a6-b57d-9631b3918867",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_f68f9dcf-fd5a-43bc-809a-bdf2dbe9f445",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_4b44cae0-387a-4d31-8d40-34588329d830"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_dd793478-287f-4021-8465-159106efc50f",
+                        "type": "TON",
+                        "operands": {
+                          "timer": {
+                            "kind": "TAG",
+                            "tagId": "tag_ea0164fa-4eae-4756-825c-8a9fcce655f5"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_532991db-8eaa-48ac-bfa2-6bb2e0df13d8",
+                  "number": 10,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_02a9d7be-8d65-4c0d-a766-dc9d685ee55f",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "MEMBER",
+                            "tagId": "tag_ea0164fa-4eae-4756-825c-8a9fcce655f5",
+                            "member": "DN"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_00a3fc8a-06e9-4a4c-a6aa-db3480a4059f",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_4b44cae0-387a-4d31-8d40-34588329d830"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_1334c2da-98e2-4cba-b9ad-a312e70068b0",
+                        "type": "OTE",
+                        "operands": {
+                          "destination": {
+                            "kind": "TAG",
+                            "tagId": "tag_b5762f4e-d689-4c1a-8c86-536d5eda7874"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_ca840a91-f5bb-4823-92fb-7f874c972074",
+                  "number": 11,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_1029653a-9488-4e25-92be-bde3749ffd36",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_b5762f4e-d689-4c1a-8c86-536d5eda7874"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_1cce505f-b43e-48df-852a-79f669f7776a",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_bb8b19fc-984e-4f71-ab47-a0a92327f3be"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_6257f97b-c017-4710-9819-ae0d4fa59b82",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "parallel",
+                        "id": "parallel_4d90f990-45f0-4571-bc5f-0c6e86015916",
+                        "branches": [
+                          {
+                            "id": "branch_07d708a5-1bf7-4848-a320-e1b8be280c5d",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_b5f69caa-0aa7-4596-98f0-2887bfd13302",
+                                  "type": "OTU",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "id": "branch_2aa4397b-ffc7-4466-b4fe-978a459c90d8",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "parallel",
+                                  "id": "parallel_e01f5b38-238d-4983-a4a9-a750ce81a23d",
+                                  "branches": [
+                                    {
+                                      "id": "branch_02008be3-1c5a-4624-9537-02cdc533c850",
+                                      "network": {
+                                        "kind": "series",
+                                        "elements": [
+                                          {
+                                            "kind": "instruction",
+                                            "id": "inst_34a0e0be-ea92-4855-a64a-7c885f3703be",
+                                            "type": "OTU",
+                                            "operands": {
+                                              "target": {
+                                                "kind": "TAG",
+                                                "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                                              }
+                                            },
+                                            "parameters": {},
+                                            "position": {
+                                              "order": 0
+                                            },
+                                            "executionState": {
+                                              "evaluated": false,
+                                              "inputPower": false,
+                                              "outputPower": false
+                                            },
+                                            "diagnosticState": []
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "id": "branch_669c425b-6d25-47c9-8288-0b0959d83161",
+                                      "network": {
+                                        "kind": "series",
+                                        "elements": [
+                                          {
+                                            "kind": "parallel",
+                                            "id": "parallel_007f2ef9-d8e7-4ba2-9a73-129f91af3f84",
+                                            "branches": [
+                                              {
+                                                "id": "branch_9723eab0-9c65-4ca5-b0c1-1506740b37e6",
+                                                "network": {
+                                                  "kind": "series",
+                                                  "elements": [
+                                                    {
+                                                      "kind": "instruction",
+                                                      "id": "inst_10e4fd1c-a5a0-4b7b-b50d-9a282a461f81",
+                                                      "type": "OTU",
+                                                      "operands": {
+                                                        "target": {
+                                                          "kind": "TAG",
+                                                          "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                                                        }
+                                                      },
+                                                      "parameters": {},
+                                                      "position": {
+                                                        "order": 0
+                                                      },
+                                                      "executionState": {
+                                                        "evaluated": false,
+                                                        "inputPower": false,
+                                                        "outputPower": false
+                                                      },
+                                                      "diagnosticState": []
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "id": "branch_f3198e13-fec7-4a6a-be45-5099d209f75f",
+                                                "network": {
+                                                  "kind": "series",
+                                                  "elements": [
+                                                    {
+                                                      "kind": "parallel",
+                                                      "id": "parallel_8ecf397c-f5cb-4004-bd80-57f7335a2f15",
+                                                      "branches": [
+                                                        {
+                                                          "id": "branch_10998f62-f968-48cb-aaed-f65306739e98",
+                                                          "network": {
+                                                            "kind": "series",
+                                                            "elements": [
+                                                              {
+                                                                "kind": "instruction",
+                                                                "id": "inst_59e37cdd-59a0-4954-9b03-440a9a7e8414",
+                                                                "type": "OTU",
+                                                                "operands": {
+                                                                  "target": {
+                                                                    "kind": "TAG",
+                                                                    "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                                                                  }
+                                                                },
+                                                                "parameters": {},
+                                                                "position": {
+                                                                  "order": 0
+                                                                },
+                                                                "executionState": {
+                                                                  "evaluated": false,
+                                                                  "inputPower": false,
+                                                                  "outputPower": false
+                                                                },
+                                                                "diagnosticState": []
+                                                              }
+                                                            ]
+                                                          }
+                                                        },
+                                                        {
+                                                          "id": "branch_56d7a819-a67c-4ee3-af54-3abf184ec839",
+                                                          "network": {
+                                                            "kind": "series",
+                                                            "elements": [
+                                                              {
+                                                                "kind": "parallel",
+                                                                "id": "parallel_9e50f2ff-82c7-430b-99cc-45ad3cb015cc",
+                                                                "branches": [
+                                                                  {
+                                                                    "id": "branch_79dd0ce3-ed52-426b-af4d-c8ba2b05adce",
+                                                                    "network": {
+                                                                      "kind": "series",
+                                                                      "elements": [
+                                                                        {
+                                                                          "kind": "instruction",
+                                                                          "id": "inst_6fafe222-51ce-4fd3-9fe3-3d3d5e9424c5",
+                                                                          "type": "OTL",
+                                                                          "operands": {
+                                                                            "target": {
+                                                                              "kind": "TAG",
+                                                                              "tagId": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54"
+                                                                            }
+                                                                          },
+                                                                          "parameters": {},
+                                                                          "position": {
+                                                                            "order": 0
+                                                                          },
+                                                                          "executionState": {
+                                                                            "evaluated": false,
+                                                                            "inputPower": false,
+                                                                            "outputPower": false
+                                                                          },
+                                                                          "diagnosticState": []
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  },
+                                                                  {
+                                                                    "id": "branch_c4f4f7ad-b78e-450d-af48-937be5521f57",
+                                                                    "network": {
+                                                                      "kind": "series",
+                                                                      "elements": [
+                                                                        {
+                                                                          "kind": "instruction",
+                                                                          "id": "inst_c157bb96-6e21-45c1-8061-4b9762806421",
+                                                                          "type": "OTU",
+                                                                          "operands": {
+                                                                            "target": {
+                                                                              "kind": "TAG",
+                                                                              "tagId": "tag_b5762f4e-d689-4c1a-8c86-536d5eda7874"
+                                                                            }
+                                                                          },
+                                                                          "parameters": {},
+                                                                          "position": {
+                                                                            "order": 0
+                                                                          },
+                                                                          "executionState": {
+                                                                            "evaluated": false,
+                                                                            "inputPower": false,
+                                                                            "outputPower": false
+                                                                          },
+                                                                          "diagnosticState": []
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_9ca92599-38ba-42c3-b09e-8f28bf7f4704",
+                  "number": 12,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_1cf15d0a-655f-4a1d-be5a-c641bbaaf668",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_6d1e3d63-30db-4d90-9975-d6d4926221a0",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_4b44cae0-387a-4d31-8d40-34588329d830"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_a3dd245f-b870-4ad5-8707-7e7cb34c5eec",
+                        "type": "OTL",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_f3c16af1-7e92-43f2-9a2c-fde627d6fd47",
+                  "number": 13,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_4efe650c-31db-4f15-969a-70671061bdb1",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_b5125c1a-cbb7-4aa0-b4fd-6c69d7e26576",
+                        "type": "OTU",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_2a79fb14-160a-4b77-a1d5-1eae1c77943a",
+                  "number": 14,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_415f11da-1c06-44fb-b7b5-a8a57012abc9",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_2a7c5811-ee36-49fa-8e9f-2c39982d5e43",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_00bd628b-93c1-4f30-a738-1c26107e9057",
+                        "type": "OTE",
+                        "operands": {
+                          "destination": {
+                            "kind": "TAG",
+                            "tagId": "tag_c9d72a63-5a7c-4300-b9a6-87e64faad2e6"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_e3d6b377-a1a4-4b1f-a094-70d178a4ac2a",
+                  "number": 15,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_72b5642c-793e-4be3-ac91-80f61d20cc9e",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_b0437540-a456-49d9-9e9e-26cb3bba85fa",
+                        "type": "XIO",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_75615605-5b74-46b1-bcf7-6bf83d550973"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 1
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "instruction",
+                        "id": "inst_5699cb80-f826-4e15-a5c2-3fa47e434e4c",
+                        "type": "OTU",
+                        "operands": {
+                          "target": {
+                            "kind": "TAG",
+                            "tagId": "tag_4df3cfac-69f9-4b5d-8255-9af0a9597730"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 2
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_05a00efe-39cd-4ca3-aa02-3c796009fbbe",
+                  "number": 16,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_997e2a8f-ab92-4799-a168-e3b0cbe61659",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "parallel",
+                        "id": "parallel_1d216f32-b4e0-4733-b736-9733f28f7927",
+                        "branches": [
+                          {
+                            "id": "branch_b665572b-437f-413d-9e8a-64d7e6a39cba",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_f580d53a-7c28-4763-9d4a-513ebb6881fd",
+                                  "type": "OTL",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "id": "branch_ef4b06ed-7410-43f5-bbc9-d3da23cd08e0",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_6829bee4-7d7e-40ad-a9ac-76c4ffb0d529",
+                                  "type": "OTU",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "rung_2177597d-28d3-47ce-8d21-6535683d69f9",
+                  "number": 17,
+                  "comment": "",
+                  "enabled": true,
+                  "network": {
+                    "kind": "series",
+                    "elements": [
+                      {
+                        "kind": "instruction",
+                        "id": "inst_15641075-8cd1-437c-92e6-00ea1490fca4",
+                        "type": "XIC",
+                        "operands": {
+                          "source": {
+                            "kind": "TAG",
+                            "tagId": "tag_b93327b1-2484-4358-98a7-10750410d97f"
+                          }
+                        },
+                        "parameters": {},
+                        "position": {
+                          "order": 0
+                        },
+                        "executionState": {
+                          "evaluated": false,
+                          "inputPower": false,
+                          "outputPower": false
+                        },
+                        "diagnosticState": []
+                      },
+                      {
+                        "kind": "parallel",
+                        "id": "parallel_c94beca5-139b-4817-a97b-ce7e2d0d4940",
+                        "branches": [
+                          {
+                            "id": "branch_212381bf-f6cf-4c35-ae2e-87490013f9ec",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "instruction",
+                                  "id": "inst_b4315797-5375-4475-9eea-9cb36ea2d1d2",
+                                  "type": "OTU",
+                                  "operands": {
+                                    "target": {
+                                      "kind": "TAG",
+                                      "tagId": "tag_ed73f16e-c7af-4aa7-9e0d-84cf8b5896ed"
+                                    }
+                                  },
+                                  "parameters": {},
+                                  "position": {
+                                    "order": 0
+                                  },
+                                  "executionState": {
+                                    "evaluated": false,
+                                    "inputPower": false,
+                                    "outputPower": false
+                                  },
+                                  "diagnosticState": []
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "id": "branch_0903605b-c16c-4476-a39b-d4b54681d260",
+                            "network": {
+                              "kind": "series",
+                              "elements": [
+                                {
+                                  "kind": "parallel",
+                                  "id": "parallel_e90bd4f0-b4bd-4442-a648-0b7881d77a2a",
+                                  "branches": [
+                                    {
+                                      "id": "branch_25dff134-acaa-4e2f-9c4d-46e399cfb182",
+                                      "network": {
+                                        "kind": "series",
+                                        "elements": [
+                                          {
+                                            "kind": "instruction",
+                                            "id": "inst_35523083-f065-4220-8944-f9bd6e3997b9",
+                                            "type": "OTU",
+                                            "operands": {
+                                              "target": {
+                                                "kind": "TAG",
+                                                "tagId": "tag_1d4d8ad6-66bc-4a40-8b39-9c875cb86c14"
+                                              }
+                                            },
+                                            "parameters": {},
+                                            "position": {
+                                              "order": 0
+                                            },
+                                            "executionState": {
+                                              "evaluated": false,
+                                              "inputPower": false,
+                                              "outputPower": false
+                                            },
+                                            "diagnosticState": []
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "id": "branch_c1406ff9-1524-4769-9b11-2bee871f8ddd",
+                                      "network": {
+                                        "kind": "series",
+                                        "elements": [
+                                          {
+                                            "kind": "parallel",
+                                            "id": "parallel_0633d334-3fc7-45fb-9455-49edab8f3cc0",
+                                            "branches": [
+                                              {
+                                                "id": "branch_b57ccabf-1204-46fe-b357-6958ee9c0ac4",
+                                                "network": {
+                                                  "kind": "series",
+                                                  "elements": [
+                                                    {
+                                                      "kind": "instruction",
+                                                      "id": "inst_d32093e6-b487-4483-98dc-5c5bfe5f2d9c",
+                                                      "type": "OTU",
+                                                      "operands": {
+                                                        "target": {
+                                                          "kind": "TAG",
+                                                          "tagId": "tag_44ba62d7-ef4b-4273-9de6-4d13cfb1134a"
+                                                        }
+                                                      },
+                                                      "parameters": {},
+                                                      "position": {
+                                                        "order": 0
+                                                      },
+                                                      "executionState": {
+                                                        "evaluated": false,
+                                                        "inputPower": false,
+                                                        "outputPower": false
+                                                      },
+                                                      "diagnosticState": []
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "id": "branch_aec117cc-9444-4655-a154-8989fbaef3d6",
+                                                "network": {
+                                                  "kind": "series",
+                                                  "elements": [
+                                                    {
+                                                      "kind": "parallel",
+                                                      "id": "parallel_ea591a14-25e8-4643-8a17-29f837cf499a",
+                                                      "branches": [
+                                                        {
+                                                          "id": "branch_30f167df-1010-499f-943e-5166f9ce69d4",
+                                                          "network": {
+                                                            "kind": "series",
+                                                            "elements": [
+                                                              {
+                                                                "kind": "instruction",
+                                                                "id": "inst_99e88fc3-9fa2-4bfe-bbe5-25c15c752c1b",
+                                                                "type": "OTU",
+                                                                "operands": {
+                                                                  "target": {
+                                                                    "kind": "TAG",
+                                                                    "tagId": "tag_042f639d-0a20-4739-9c23-6d2a37863360"
+                                                                  }
+                                                                },
+                                                                "parameters": {},
+                                                                "position": {
+                                                                  "order": 0
+                                                                },
+                                                                "executionState": {
+                                                                  "evaluated": false,
+                                                                  "inputPower": false,
+                                                                  "outputPower": false
+                                                                },
+                                                                "diagnosticState": []
+                                                              }
+                                                            ]
+                                                          }
+                                                        },
+                                                        {
+                                                          "id": "branch_5d7b2666-cf06-4ff6-b637-57df4dc7b76b",
+                                                          "network": {
+                                                            "kind": "series",
+                                                            "elements": [
+                                                              {
+                                                                "kind": "instruction",
+                                                                "id": "inst_9b2d0367-5e58-4919-b004-9cae0681f129",
+                                                                "type": "OTU",
+                                                                "operands": {
+                                                                  "target": {
+                                                                    "kind": "TAG",
+                                                                    "tagId": "tag_b0469adb-066a-4e6b-ac5f-d3b9883c5d54"
+                                                                  }
+                                                                },
+                                                                "parameters": {},
+                                                                "position": {
+                                                                  "order": 0
+                                                                },
+                                                                "executionState": {
+                                                                  "evaluated": false,
+                                                                  "inputPower": false,
+                                                                  "outputPower": false
+                                                                },
+                                                                "diagnosticState": []
+                                                              }
+                                                            ]
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hmi": null,
+  "ioLinks": {
+    "formatVersion": "LABS-PROJECT-IO-LINKS-V1",
+    "projectId": "project-3d549bed-d158-44a3-a739-e7f10469cf8c",
+    "links": [],
+    "setups": {},
+    "joint": null
+  }
+}
