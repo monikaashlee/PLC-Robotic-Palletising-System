@@ -62,6 +62,26 @@ This project represents selected PLC control functions for a material-handling s
 | gripper_ok | Gripper status feedback |
 | Pick_Complete | Pick confirmation |
 
+## Project Screenshots
+
+The following screenshots are captured from the PLC project recording and show the programming environment and ladder logic implementation.
+
+### PLC Programming Environment
+
+![PLC project programming environment](docs/images/project_video2_23s.png)
+
+### Ladder Logic Implementation
+
+![PLC ladder logic implementation](docs/images/project_video2_34s.png)
+
+### Additional Ladder Logic View
+
+![PLC ladder logic additional view](docs/images/project_video3_00s.png)
+
+### Project Tags and Logic
+
+![PLC project tags and logic](docs/images/project_video3_11s.png)
+
 ## Implementation Scope
 
 The current project implements system-running control, unclassified-box rejection, pick-command generation and pick confirmation.
